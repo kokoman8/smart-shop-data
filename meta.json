@@ -1,26 +1,16 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-22T04:07:25.942Z",
-  "catalogVersion": 172,
+  "updatedAt": "2026-12-23T03:17:35.176Z",
+  "catalogVersion": 173,
   "full": {
     "file": "snapshot-full.json.gz",
-    "version": 172,
-    "hash": "19edb7b6f213bf4b",
-    "count": 19138,
-    "gzBytes": 2996800,
-    "generatedAt": "2026-12-22T04:07:22.287Z"
+    "version": 173,
+    "hash": "e2e5628162256708",
+    "count": 19160,
+    "gzBytes": 3001785,
+    "generatedAt": "2026-12-23T03:17:30.906Z"
   },
   "deltas": [
-    {
-      "version": 159,
-      "file": "delta-159.json.gz",
-      "hash": "48f533ee668b9fac",
-      "count": 2418,
-      "removed": 0,
-      "historyPoints": 2313,
-      "gzBytes": 961380,
-      "generatedAt": "2026-12-16T03:19:42.386Z"
-    },
     {
       "version": 160,
       "file": "delta-160.json.gz",
@@ -150,14 +140,24 @@
       "historyPoints": 10,
       "gzBytes": 647135,
       "generatedAt": "2026-12-22T04:07:22.287Z"
+    },
+    {
+      "version": 173,
+      "file": "delta-173.json.gz",
+      "hash": "cb5eb4f4a03ab884",
+      "count": 416,
+      "removed": 0,
+      "historyPoints": 333,
+      "gzBytes": 691829,
+      "generatedAt": "2026-12-23T03:17:30.906Z"
     }
   ],
   "history": {
     "file": "history-full.json.gz",
-    "version": 172,
-    "hash": "191a6b7206280371",
-    "points": 101403,
-    "gzBytes": 811302,
-    "generatedAt": "2026-12-22T04:07:22.287Z"
+    "version": 173,
+    "hash": "eab6f58ccd2680b7",
+    "points": 101736,
+    "gzBytes": 813690,
+    "generatedAt": "2026-12-23T03:17:30.906Z"
   }
 }
